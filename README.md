@@ -1,0 +1,1 @@
+# K-Means-klasterlash-bilan-ishlash
